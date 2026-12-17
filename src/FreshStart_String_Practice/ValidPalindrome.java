@@ -20,7 +20,7 @@ public class ValidPalindrome {
             } else if (!Character.isLetterOrDigit(c2)) {
                 end--;
             } else if (Character.toLowerCase(c1) != Character.toLowerCase(c2)) {
-                return  false;
+                return false;
             } else {
                 start++;
                 end--;

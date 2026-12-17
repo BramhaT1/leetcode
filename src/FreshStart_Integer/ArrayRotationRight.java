@@ -6,8 +6,9 @@ public class ArrayRotationRight {
         int k = 3;
         rotateArray(nums, k);
         printArray(nums);
-
     }
+
+    // actual implementation starts
     public static void rotateArray(int[] nums, int k) {
 
         int arrayLength = nums.length;

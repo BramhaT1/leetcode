@@ -3,23 +3,36 @@ import java.util.List;
 import java.util.ArrayList;
 public class MissingNumber {
     public static void main(String[] args) {
-        int[] arr = {4,3,2,7,8,2,3,1};
+        int[] arr = {9,6,4,2,3,5,7,0,1};
+
+        boolean zeroPresent = false;
 
         for (int i = 0; i < arr.length; i++) {
-            int index = Math.abs(arr[i]);
 
-            if (arr[index - 1] > 0) {
-                arr[index - 1] = arr[index - 1] * (-1);
+            int value = Math.abs(arr[i]);
+
+            if (value == 0) {
+                zeroPresent = true;
+            } else if (value < arr.length) {
+                if (arr[value] > 0) {
+                    arr[value] = -arr[value];
+                }
             }
         }
 
         List<Integer> result = new ArrayList<>();
-        for (int i = 0; i < arr.length; i++) {
+
+        if (!zeroPresent) {
+            result.add(0);
+        }
+
+        for (int i = 1; i < arr.length; i++) {
             if (arr[i] > 0) {
-                result.add(i+1);
+                result.add(i);
             }
         }
 
         System.out.println(result);
     }
 }
+

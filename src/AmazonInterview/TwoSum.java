@@ -4,7 +4,8 @@ import java.util.HashMap;
 
 public class TwoSum {
     public static void main(String[] args) {
-        int[] numbers = {2,11,5,10,7,8};
+        //int[] numbers = {2,11,5,10,7,8};
+        int[] numbers = {1,2,3,4,5};
         int[] result = twoSum(numbers, 9);
         System.out.println(result[0] + "," +result[1]);
 
