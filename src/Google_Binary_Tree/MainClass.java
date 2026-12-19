@@ -2,6 +2,7 @@ package Google_Binary_Tree;
 
 public class MainClass {
     public static void main(String[] args) {
+
         Node n1 = new Node(1);
         Node n2 = new Node(4);
         Node n3 = new Node(2);
@@ -18,7 +19,10 @@ public class MainClass {
         n3.left = n6;
 
         inorder(root);
-
+        System.out.println();
+        preorder(root);
+        System.out.println();
+        postorder(root);
     }
 
     static void inorder(Node root) {
@@ -37,8 +41,20 @@ public class MainClass {
             return;
         }
         // Node -> Left -> Right
-        System.out.println();
-        preorder(node.);
+        System.out.print(root.data + " ");
+        preorder(root.left);
+        preorder(root.right);
+    }
+
+    static void postorder(Node root) {
+        // using recursion
+        if (root == null) {
+            return;
+        }
+        // Left -> Right -> Node
+        postorder(root.left);
+        postorder(root.right);
+        System.out.print(root.data + " ");
     }
 
 }
