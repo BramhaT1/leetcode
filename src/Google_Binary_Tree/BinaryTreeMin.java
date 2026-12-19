@@ -1,4 +1,7 @@
 package Google_Binary_Tree;
 
-public class BInaryTreeMin {
+public class BinaryTreeMin {
+    public static void main(String[] args) {
+        
+    }
 }
