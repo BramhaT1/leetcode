@@ -17,8 +17,28 @@ public class MainClass {
         n2.right = n5;
         n3.left = n6;
 
-        inorder()
+        inorder(root);
 
+    }
+
+    static void inorder(Node root) {
+        // using recursion
+        if (root == null) {
+            return;
+        }
+        inorder(root.left);
+        System.out.print(root.data + " ");
+        inorder(root.right);
+    }
+
+    static void preorder(Node root) {
+        // using recursion
+        if (root == null) {
+            return;
+        }
+        // Node -> Left -> Right
+        System.out.println();
+        preorder(node.);
     }
 
 }
