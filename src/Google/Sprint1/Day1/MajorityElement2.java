@@ -23,8 +23,35 @@ public class MajorityElement2 {
 
         // Step - 1: Identify the candidates
         for (int i = 0; i < nums.length; i++) {
-            
+            if (nums[i] == candidate1) {
+                count1++;
+            } else if (nums[i] == candidate2) {
+                count2++;
+            } else if (count1 == 0) {
+                candidate1 = nums[i];
+            } else if (count2 == 0) {
+                candidate2 = nums[i];
+            } else {
+                count1--;
+                count2--;
+            }
         }
+
+        // Step - 2: Reset the counters and find the actual number of occurrences of the shortlisted candidates
+        count1 = 0;
+        count2 = 0;
+
+        for (int i = 0; i < nums.length; i++) {
+            if (nums[i] == candidate1) {
+                count1++;
+            } else if (nums[i] == candidate2) {
+                count2++;
+            }
+        }
+
+        // Step - 3: Collect the results
+        if (count1 > nums.length/3) result.add(candidate1);
+        if (count2 > nums.length/3) result.add(candidate2);
 
 
         return result;
