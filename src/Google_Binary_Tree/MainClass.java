@@ -28,7 +28,7 @@ public class MainClass {
     static void inorder(Node root) {
         // using recursion
         if (root == null) {
-            return;   
+            return;
         }
         inorder(root.left);
         System.out.print(root.data + " ");
