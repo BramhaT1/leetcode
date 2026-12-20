@@ -6,7 +6,7 @@ import java.util.List;
 
 public class MajorityElement2 {
     public static void main(String[] args) {
-        int[] nums = {1, 2, 1, 1, 3, 2};
+        int[] nums = {1, 2, 1, 2};
 
         MajorityElement2 solution = new MajorityElement2();
         List<Integer> result = solution.majorityElementTwo(nums);
