@@ -1,4 +1,4 @@
-package Google.Sprint1.Day1;
+package Google.Sprint1;
 
 import java.util.ArrayList;
 import java.util.Arrays;
